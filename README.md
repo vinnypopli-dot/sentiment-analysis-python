@@ -1,2 +1,2 @@
 # sentiment-analysis-python
-python project
+sentiment analysis python project
